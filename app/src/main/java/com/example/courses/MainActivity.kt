@@ -49,7 +49,6 @@ class MainActivity : ComponentActivity() {
 fun TopicCard(topic: Topic, modifier: Modifier = Modifier) {
     Card(modifier = modifier) {
         Row {
-            // Изображение 68x68 dp[cite: 25]
             Image(
                 painter = painterResource(id = topic.imageRes),
                 contentDescription = null,
@@ -58,7 +57,6 @@ fun TopicCard(topic: Topic, modifier: Modifier = Modifier) {
             )
 
             Column {
-                // Название темы
                 Text(
                     text = stringResource(id = topic.name),
                     style = MaterialTheme.typography.bodyMedium,
@@ -70,7 +68,6 @@ fun TopicCard(topic: Topic, modifier: Modifier = Modifier) {
                     )
                 )
 
-                // Иконка и количество курсов
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.padding(start = 16.dp)
@@ -93,7 +90,6 @@ fun TopicCard(topic: Topic, modifier: Modifier = Modifier) {
 
 @Composable
 fun TopicGrid(modifier: Modifier = Modifier) {
-    // Сетка из двух столбцов[cite: 25]
     LazyVerticalGrid(
         columns = GridCells.Fixed(2),
         verticalArrangement = Arrangement.spacedBy(8.dp),
